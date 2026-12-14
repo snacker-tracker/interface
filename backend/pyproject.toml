@@ -14,7 +14,7 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-stepdag = { git = "https://github.com/snacker-tracker/interface", subdirectory = "stepdag", rev = "d8528a91b546c7ac6ef9ff72136a8ad152a0d6aa" }
+stepdag = { git = "https://github.com/snacker-tracker/interface", subdirectory = "stepdag", rev = "f456d39318861b3316f2da2989791cf649b1019b" }
 
 [project.scripts]
 snacker = "snacker.cli:main"
